@@ -1,0 +1,1 @@
+Currently Zorkus 1 has been released, and it has about 200 lines of python code. It took about 2 hours and 30 mins to make.
