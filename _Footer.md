@@ -1,1 +1,1 @@
-Here you will find all the latest news and info about Text-Games!
+Currently, Zorkus 1 has been made! It is the first game of the Zorkus Series! It has been written in python and was programmed by Arthur Keller. Soon there will be Zorkus 2 as well!
