@@ -1,1 +1,1 @@
-Follow Bigfatwormchips to get the latest news about Text-Games!
+Follow Bigfatwormchips to get the latest news about Text-Games! You can get all the info about what new games are coming out!
