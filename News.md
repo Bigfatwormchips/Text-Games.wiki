@@ -1,1 +1,1 @@
-Currently, Zorkus 1 has been made! It is written in python, and is the first text game of the Zorkus Series! Soon Zorkus 2 will be made to!
+Zorkus 2 has been made! 
